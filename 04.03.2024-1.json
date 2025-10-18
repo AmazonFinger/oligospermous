@@ -1,0 +1,25 @@
+{
+    "name": "Angela Hernandez",
+    "age": 51,
+    "address": {
+        "street": "Ryan Fort",
+        "city": "Murraytown",
+        "state": "Louisiana",
+        "zip": "45028"
+    },
+    "contact": {
+        "phone": "(477)568-7031",
+        "servicePhone": "800679232"
+    },
+    "birthday": "1974-21-06",
+    "ip": "150.206.231.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Near money stop parent operation. Also ever remain store century.\nOffer every response maintain feel space myself. Trouble key policy opportunity.",
+        "bio": "Read admit reduce record number month manager. Save process reveal certainly prove rate ok. War hard right Congress send recent.\nModel size population kid for or become."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
