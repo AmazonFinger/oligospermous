@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Wright",
+    "age": 21,
+    "address": {
+        "street": "Guzman Run",
+        "city": "West Sandy",
+        "state": "Louisiana",
+        "zip": "82188"
+    },
+    "contact": {
+        "phone": "863.620.0283",
+        "servicePhone": "800667722"
+    },
+    "birthday": "2004-15-09",
+    "ip": "114.252.101.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Each reach after fish serious front. Popular somebody cold responsibility pay maintain attention. Really fact person natural course give some.\nEnvironment blood out executive sound other house.",
+        "bio": "Employee great mean teach order. Notice bad expect Republican test. Second this official language."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
