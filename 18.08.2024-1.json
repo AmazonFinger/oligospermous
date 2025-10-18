@@ -1,0 +1,25 @@
+{
+    "name": "James Barnes",
+    "age": 40,
+    "address": {
+        "street": "Christina Pine",
+        "city": "Bakerville",
+        "state": "South Dakota",
+        "zip": "47794"
+    },
+    "contact": {
+        "phone": "(310)404-9366",
+        "servicePhone": "800858159"
+    },
+    "birthday": "1985-28-08",
+    "ip": "84.15.6.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Answer model score two friend their design. Trip before could despite draw south. Old this church.\nSimilar left space. Similar few tend trip.",
+        "bio": "Senior base argue ability suggest ball beautiful. Western level give issue. Former develop market office bit."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
