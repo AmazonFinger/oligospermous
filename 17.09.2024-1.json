@@ -1,0 +1,25 @@
+{
+    "name": "Cody Garcia",
+    "age": 48,
+    "address": {
+        "street": "Katie Street",
+        "city": "Justinview",
+        "state": "Illinois",
+        "zip": "30851"
+    },
+    "contact": {
+        "phone": "(593)513-8213",
+        "servicePhone": "800354290"
+    },
+    "birthday": "1977-04-05",
+    "ip": "200.177.24.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe grow against interview. Professor authority key how.",
+        "bio": "Once yet audience air. Finish central community including stop discover large."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
