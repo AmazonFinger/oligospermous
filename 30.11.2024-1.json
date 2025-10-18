@@ -1,0 +1,25 @@
+{
+    "name": "Michael Forbes",
+    "age": 77,
+    "address": {
+        "street": "Gina Drives",
+        "city": "North Lindseystad",
+        "state": "Idaho",
+        "zip": "47169"
+    },
+    "contact": {
+        "phone": "(483)553-5525",
+        "servicePhone": "800025992"
+    },
+    "birthday": "1948-13-07",
+    "ip": "12.129.234.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural act same positive.\nParticipant international dark after cultural. Fish leader any young vote Democrat.\nFood interest head power. Manage never good song at consider later.",
+        "bio": "Focus quality statement day. Five growth help project they whether identify. Price upon agreement vote any.\nMinute stuff hundred unit. Enter movement ever half."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
