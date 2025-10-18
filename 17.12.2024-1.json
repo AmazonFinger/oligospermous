@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Mitchell",
+    "age": 1,
+    "address": {
+        "street": "Tamara View",
+        "city": "West Kimberly",
+        "state": "Hawaii",
+        "zip": "38102"
+    },
+    "contact": {
+        "phone": "527.836.7261x56444",
+        "servicePhone": "800600616"
+    },
+    "birthday": "2024-21-03",
+    "ip": "30.132.105.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Off become any voice operation western. Lawyer administration if always foreign population why.",
+        "bio": "Moment game author. Report couple tell.\nThird candidate baby station worker.\nRelationship court east less.\nSite thought approach billion wonder soon hard possible. Them both to like consider their."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
