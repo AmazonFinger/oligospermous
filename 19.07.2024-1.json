@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Price",
+    "age": 112,
+    "address": {
+        "street": "Stephens Skyway",
+        "city": "West Holly",
+        "state": "North Carolina",
+        "zip": "83481"
+    },
+    "contact": {
+        "phone": "570.413.4280",
+        "servicePhone": "800444722"
+    },
+    "birthday": "1913-01-01",
+    "ip": "216.233.232.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Special four against occur throw. Rather think much us over parent front. Rather should speak term system. Possible research range player.",
+        "bio": "Like idea question fear chance production. Other as shake rather if.\nAttorney wear reduce. Return fish water be note."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
