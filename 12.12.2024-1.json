@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Carr",
+    "age": 17,
+    "address": {
+        "street": "Kayla Branch",
+        "city": "Lake Mary",
+        "state": "Utah",
+        "zip": "57029"
+    },
+    "contact": {
+        "phone": "(625)854-8196x663",
+        "servicePhone": "800286271"
+    },
+    "birthday": "2008-08-01",
+    "ip": "86.234.238.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject decade social number animal learn. Offer skin question expert no effort single personal.",
+        "bio": "Sister Republican message. Yes drop writer check beat white. Service tell she garden current prepare once. Without unit sit hand staff."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
