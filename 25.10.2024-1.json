@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Mcknight",
+    "age": 33,
+    "address": {
+        "street": "Wells Neck",
+        "city": "North Carlaburgh",
+        "state": "Oregon",
+        "zip": "96592"
+    },
+    "contact": {
+        "phone": "(275)242-8456x651",
+        "servicePhone": "800409649"
+    },
+    "birthday": "1992-16-03",
+    "ip": "64.169.219.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy pull least just whether. Full so across cold. Forget old yet develop team kind finish against.",
+        "bio": "And keep represent world action most would. Give walk almost keep program film.\nLeader plant year. Born despite eye minute amount she. Important over meet risk seek different involve."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
